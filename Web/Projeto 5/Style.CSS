@@ -1,0 +1,137 @@
+body { background-color: lightblue;
+margin: 0%;
+}
+
+#menu {background-color: lightskyblue;
+margin-top: -20px;
+width: 300px;
+height: 1500px;
+text-align: center;
+margin-top: -32;
+}
+
+.logo   {width: 200px;
+margin-top: 50px;
+border-radius: 50%;
+border: 5px double #4d49494a;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.4);
+}
+h1, h2  {font-size: 1,3rem;
+font-family: sans-seri;
+color: rgb(79, 84, 228);
+text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.4);
+}
+
+.links1 { text-decoration: none;
+    color: #fff;
+    font-size: 1.5rem;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 0;
+    transition: all 0.7s ease;
+    text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.4);
+}
+
+.links1:hover   { background-color: #fff;
+color: black;
+
+}
+
+header {
+    float: left;
+}
+
+.info01 {
+background-color: #fff;
+margin: 2rem 1rem 1rem 21rem;
+padding: 0.5rem;
+border-radius: 1rem;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);  
+}
+
+.info02 {
+background-color: #fff;
+margin: 2rem 1rem 1rem 1rem;
+padding: 0.5rem;
+border-radius: 1rem 0;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 250px;
+height: 180px;
+}
+
+.info03 {
+background-color: #fff;
+margin: 2rem 1rem 1rem 1rem;
+padding: 0.5rem;
+border-radius: 1rem 0;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 250px;
+height: 180px;
+}
+
+.info04 {
+background-color: #fff;
+margin: 2rem 1rem 1rem 1rem;
+padding: 0.5rem;
+border-radius: 1rem 0;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 250px;
+height: 180px;
+}
+
+.info05 {
+background-color: #fff;
+margin: 2rem 1rem 1rem 1rem;
+padding: 0.5rem;
+border-radius: 1rem 0;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5) ;
+width: 250px;
+height: 180px;
+}
+
+.info06 {
+background-color: #fff;
+margin: 2rem 1rem 1rem 1rem;
+padding: 0.5rem;
+border-radius: 1rem 0;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 250px;
+height: 180px;
+}
+
+.info07 {
+background-color: #fff;
+margin: 2rem 1rem 1rem 1rem;
+padding: 0.5rem;
+border-radius: 1rem 0;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 250px;
+height: 180px;
+}
+
+.info08 {
+background-color: #fff;
+margin: 2rem 1rem 1rem 1rem;
+padding: 0.5rem;
+border-radius: 1rem 0;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 250px;
+height: 180px;
+}
+
+#conteudo   {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+}
+
+footer  {
+    background-color: #1151ab;
+    color: rgb(84, 225, 218);
+    font-size: 1.5rem;
+    font-family: sans-serif;
+    clear: both;
+    padding: 0.5rem;
+    text-align: center;
+}
